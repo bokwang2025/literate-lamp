@@ -1,0 +1,8 @@
+cd /Users/jeoungyenlee/Desktop/공공데이터/webapp
+
+git init
+git add .
+git commit -m "initial commit"
+git branch -M main
+git remote add origin https://github.com/본인아이디/레포이름.git
+git push -u origin main
